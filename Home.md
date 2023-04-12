@@ -1,4 +1,4 @@
-`escapeRoom` is a fully customisable, open-source escape room experience built on an R Shiny app.
+`escapeRoom` is a fully customisable, open-source escape room experience built on an R Shiny app. <img src="https://raw.githubusercontent.com/PeterM74/escapeRoom/main/docs/wiki/escapeRoomHexsticker.gif" align="right" height="150" width="150"/>
 
 ## Origins
 I was tasked with organising the first team building activity for our team of data analysts which comprised a broad collection of individuals of different skill levels with no common programming language. As it was our first activity, I wanted to build a positive team environment where everyone worked together towards a common goal, there was no competition (to benefit our early-career members), and most of all have fun. To this end, an escape room seemed to fit the brief perfectly, however I wanted to avoid buying dozens of lockboxes and there was no open source options ready to go online that fit my vision. So I built this project to serve as the central repository of puzzles and answers that the participants would interact with.
